@@ -1,9 +1,12 @@
 body {
     margin: 20px 2%;
-    border: 2px solid black;
-    padding: 4px 8px 42px;
-    min-height: 160px;
     font-family: "Times New Roman", serif;
+}
+
+.page-box {
+    border: 2px solid black;
+    padding: 4px 8px 12px;
+    min-height: 160px;
 }
 
 header {
@@ -59,4 +62,10 @@ header span {
 
 .clear {
     clear: both;
+}
+
+.site-footer {
+    margin-top: 12px;
+    text-align: left;
+    line-height: 1.5;
 }
