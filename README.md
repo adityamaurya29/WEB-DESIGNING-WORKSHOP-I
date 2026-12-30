@@ -5,6 +5,6 @@
 This repo includes Experiments 1-10 
 from Practical file and Assignment
 
-Completed by - Aditya Kumar Maurya <br>
-               2026B01010410
+Completed by - <br> Aditya Kumar Maurya <br>
+               2026B01010410 <br>
                CSE-2
