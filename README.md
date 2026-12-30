@@ -1,7 +1,9 @@
 # WEB DESIGNING WORKSHOP I
 
 ## PRACTICAL FILE
-This repo includes Experiments 1-10 from Practical file and Assignment
+
+This repo includes Experiments 1-10 
+from Practical file and Assignment
 
 Completed by - Aditya Kumar Maurya
                2026B01010410
