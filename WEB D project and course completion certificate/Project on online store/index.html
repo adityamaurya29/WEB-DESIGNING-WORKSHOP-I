@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <div class="logo">☀ Weather<span>Now</span></div>
+
+            <select class="location">
+                <option>New Delhi, India</option>
+            </select>
+        </header>
+
+        <!-- Temperature Unit Selection -->
+        <input type="radio" name="unit" id="celsius" checked>
+        <input type="radio" name="unit" id="fahrenheit">
+
+        <div class="unit-toggle">
+            <label for="celsius">°C Celsius</label>
+            <label for="fahrenheit">°F Fahrenheit</label>
+        </div>
+
+        <!-- Main Weather Card -->
+        <section class="main-weather">
+
+            <div class="weather-info">
+                <h2>New Delhi, India</h2>
+                <p class="date">Thursday, December 31, 2026</p>
+
+                <div class="temperature">
+                    <span class="celsius">8.2°C</span>
+                    <span class="fahrenheit">46.8°F</span>
+                </div>
+
+                <p class="condition">Mainly Clear</p>
+                <p class="feels">
+                    <span class="celsius">Feels like 5.7°C</span>
+                    <span class="fahrenheit">Feels like 42.3°F</span>
+                </p>
+            </div>
+
+            <div class="weather-icon">☀️</div>
+
+        </section>
+
+        <!-- Today's Highlights -->
+        <h2 class="section-title">Today's Highlights</h2>
+
+        <section class="weather-grid">
+
+            <div class="card">
+                <div class="card-icon">💨</div>
+                <h3>Wind Speed</h3>
+                <p>10.1 km/h</p>
+                <small>North West (297°)</small>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">💧</div>
+                <h3>Humidity</h3>
+                <p>85%</p>
+                <small>High humidity</small>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🌡️</div>
+                <h3>Pressure</h3>
+                <p>1020 hPa</p>
+                <small>Normal pressure</small>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">👁️</div>
+                <h3>Visibility</h3>
+                <p>5.7 km</p>
+                <small>Reduced visibility</small>
+            </div>
+
+        </section>
+
+        <!-- Air Quality -->
+        <h2 class="section-title">Air Quality Index</h2>
+
+        <section class="weather-grid">
+
+            <div class="card aqi-card">
+                <div class="card-icon">🌿</div>
+                <h3>Air Quality Index</h3>
+                <p>65 AQI</p>
+                <span class="aqi-status">MODERATE</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🌫️</div>
+                <h3>PM 2.5</h3>
+                <p>59.0 µg/m³</p>
+                <small>Fine particles</small>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏭</div>
+                <h3>PM 10</h3>
+                <p>59.6 µg/m³</p>
+                <small>Coarse particles</small>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🍃</div>
+                <h3>Air Condition</h3>
+                <p>Moderate</p>
+                <small>Air quality caution</small>
+            </div>
+
+        </section>
+
+        <!-- Weather Forecast -->
+        <h2 class="section-title">5-Day Forecast</h2>
+
+        <section class="forecast">
+
+            <div class="forecast-card">
+                <h3>Friday</h3>
+                <div class="icon">☀️</div>
+                <p><span class="celsius">18.5°C</span><span class="fahrenheit">65.3°F</span></p>
+                <small>Overcast</small>
+            </div>
+
+            <div class="forecast-card">
+                <h3>Saturday</h3>
+                <div class="icon">🌤️</div>
+                <p><span class="celsius">17.8°C</span><span class="fahrenheit">64.0°F</span></p>
+                <small>Overcast</small>
+            </div>
+
+            <div class="forecast-card">
+                <h3>Sunday</h3>
+                <div class="icon">🌦️</div>
+                <p><span class="celsius">19.6°C</span><span class="fahrenheit">67.3°F</span></p>
+                <small>Rain shower</small>
+            </div>
+
+            <div class="forecast-card">
+                <h3>Monday</h3>
+                <div class="icon">☀️</div>
+                <p><span class="celsius">21.7°C</span><span class="fahrenheit">71.1°F</span></p>
+                <small>Overcast</small>
+            </div>
+
+            <div class="forecast-card">
+                <h3>Tuesday</h3>
+                <div class="icon">🌫️</div>
+                <p><span class="celsius">21.1°C</span><span class="fahrenheit">70.0°F</span></p>
+                <small>Fog</small>
+            </div>
+
+        </section>
+
+        <!-- Sunrise and Sunset -->
+        <h2 class="section-title">Sunrise & Sunset</h2>
+
+        <section class="sun-info">
+
+            <div class="sun-card">
+                <h3>🌅 Sunrise</h3>
+                <p>07:13 AM</p>
+            </div>
+
+            <div class="sun-card">
+                <h3>🌇 Sunset</h3>
+                <p>05:34 PM</p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 WeatherNow | Weather Dashboard</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
